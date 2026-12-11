@@ -1,5 +1,7 @@
 # UT-PO-001-001-001: LeadTimeDTO Calculation
 
+@BABOK Related: UT-PO-001-001-001, UC-PO-001, BR-PO-001, FR-PO-001-001
+
 ## Version
 1.0.0
 
@@ -38,3 +40,9 @@ received_date = '2026-09-10' (9 days)
 
 ### Related FR
 FR-PO-001-001
+
+## Relationships
+
+**Parent:** `ksf_FA_PurchaseOrderTracking/ProjectDcs/UC/UC-PO-001-track-lead-time.md`
+**Requirements covered:** BR-PO-001, FR-PO-001-001
+**Tests:** _none_

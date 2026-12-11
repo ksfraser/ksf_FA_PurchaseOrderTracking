@@ -49,3 +49,8 @@ Without PO tracking:
 - FA `purch_orders` table (read only)
 - FA `grns` table (read only)
 - `ksf_common_db` for DB abstraction
+
+## Relationships
+
+**Use Cases:** `ksf_FA_PurchaseOrderTracking/ProjectDcs/UC/UC-PO-001-track-lead-time.md`
+**Tests:** UT-PO-001-001-001, UT-PO-001-002-001

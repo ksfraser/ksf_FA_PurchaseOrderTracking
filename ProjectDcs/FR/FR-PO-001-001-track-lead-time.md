@@ -45,3 +45,8 @@ variance = lead_time - expected_lead_time
 - [ ] Variance correctly signed (positive = late, negative = early)
 - [ ] On-time flag accurate
 - [ ] Pending POs tracked separately
+
+## Relationships
+
+**Use Cases:** `ksf_FA_PurchaseOrderTracking/ProjectDcs/UC/UC-PO-001-track-lead-time.md`
+**Tests:** UT-PO-001-001-001

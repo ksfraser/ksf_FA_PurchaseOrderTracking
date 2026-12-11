@@ -1,5 +1,7 @@
 # UC-PO-001: Track PO Lead Time
 
+@BABOK Related: UC-PO-001, BR-PO-001, FR-PO-001-001, FR-PO-001-002
+
 ## Version
 1.0.0
 
@@ -40,3 +42,10 @@ GRN received or nightly cron
 
 ### Related FR
 FR-PO-001-001
+
+## Relationships
+
+**Parent:** `ksf_FA_PurchaseOrderTracking/ProjectDcs/BR/BR-PO-001-po-tracking.md`
+**Children:** _none_
+**Requirements covered:** BR-PO-001, FR-PO-001-001, FR-PO-001-002
+**Tests:** UT-PO-001-001-001, UT-PO-001-002-001

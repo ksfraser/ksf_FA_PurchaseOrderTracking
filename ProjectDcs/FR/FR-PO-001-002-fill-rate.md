@@ -42,3 +42,8 @@ fill_rate = (received_qty / ordered_qty) * 100
 - [ ] Fill rate capped at 100% for over-shipments
 - [ ] Shortfall correctly calculated
 - [ ] Multiple receipts accumulate correctly
+
+## Relationships
+
+**Use Cases:** `ksf_FA_PurchaseOrderTracking/ProjectDcs/UC/UC-PO-001-track-lead-time.md`
+**Tests:** UT-PO-001-002-001
